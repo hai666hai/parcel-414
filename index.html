@@ -1,0 +1,626 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>拼多多 · 深夜拼单 | 恐怖 ARG</title><meta name="robots" content="noindex,nofollow">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f7;color:#262225;font:15px Arial,"Microsoft YaHei",sans-serif;--red:#e51c25}button,input{font:inherit;color:inherit;border:0;background:none;min-width:0}button{cursor:pointer;padding:0}button:hover{filter:brightness(.91);color:var(--red)}svg{width:23px;height:23px;vertical-align:middle;flex:none}header{background:white;border-bottom:1px solid #eee}.wrap{width:min(1180px,93%);margin:auto}.row,nav,.line{display:flex;align-items:center;justify-content:space-between}.row{height:88px;gap:4%}.logo{font-size:30px;font-weight:900;color:var(--red);display:flex;align-items:center;gap:10px;white-space:nowrap}.logo svg{width:46px;height:46px}form{flex:1;max-width:550px;display:flex;align-items:center;border:2px solid var(--red);border-radius:30px;padding-left:15px;color:#888;height:44px;gap:8px}input{flex:1;outline:none;color:#222;width:100%}form button,.red{background:var(--red);color:white!important;border-radius:25px;height:100%;padding:0 28px;font-weight:bold}.actions{display:flex;gap:26px}.actions button{position:relative;white-space:nowrap;font-size:14px}.actions svg{margin-right:6px}sup{position:absolute;left:14px;top:-9px;background:var(--red);border:1px solid white;color:white;border-radius:10px;font:bold 11px/16px Arial;width:18px}nav{gap:44px;justify-content:start;overflow:auto;scrollbar-width:none;white-space:nowrap}nav>*{flex:none}nav button{height:48px;font-size:16px;position:relative}nav .on{font-weight:bold;color:var(--red)}.on:after{content:"";position:absolute;bottom:0;left:20%;right:20%;height:3px;background:currentColor;border-radius:4px}nav span{margin-left:auto;color:#999;font-size:13px}
+.hero{isolation:isolate;position:relative;overflow:hidden;margin-top:20px;border-radius:16px;background:linear-gradient(110deg,#1c0505,#490705 34%,#0b0303 72%);color:#fff3dc;height:clamp(280px,26vw,332px);display:flex;align-items:center;cursor:pointer}.hero img{position:absolute;z-index:-3;width:55%;right:0;top:49%;transform:translateY(-50%);mask-image:linear-gradient(90deg,transparent,black 22%);filter:saturate(1.23)}.hero .ghost{right:35%;width:30%;opacity:.24;mix-blend-mode:screen;filter:grayscale(1) sepia(1) saturate(9) hue-rotate(315deg);mask-image:linear-gradient(90deg,transparent,#000 50%,transparent)}.hero:after,.cam:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 2px,#0002 3px),radial-gradient(ellipse,#0000 45%,#10000088);pointer-events:none;z-index:-1}.copy{margin-left:6%}.tag{display:flex;align-items:center;gap:9px;font-weight:bold;letter-spacing:2px;color:#ffd7b4}.tag b{font: bold 16px monospace;background:#090000;padding:5px 7px;border-radius:5px;letter-spacing:1px;color:white}.tag i,.live:before{display:inline-block;width:8px;height:8px;background:#ff2525;box-shadow:0 0 12px red;border-radius:50%;content:""}h1{font:900 clamp(55px,6.4vw,88px)/1.15 SimSun,serif;margin:12px 0 5px;letter-spacing:5px;text-shadow:-3px 2px #bb0c06,2px 0 #540000;transform:skew(-6deg)}.sub{font-size:18px;letter-spacing:3px}.cta{display:flex;align-items:center;gap:22px;margin-top:22px}.cta button{font-size:17px;height:45px;background:linear-gradient(#ff4432,#d80b09);box-shadow:0 4px 22px #ed120644}.cta strong{font-size:32px}.cta small{font-size:17px}.live{position:absolute;right:20px;top:18px;color:white;font:13px monospace;letter-spacing:2px}.live:before{margin-right:8px}.line{margin:26px 0 16px}.line b{font-size:22px}.line b:before{content:"";display:inline-block;width:5px;height:21px;background:var(--red);margin-right:10px;vertical-align:-3px;border-radius:3px}.line button{color:#777;font-size:14px}.line svg{width:17px;margin-right:6px}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.card{background:white;border-radius:12px;overflow:hidden;text-align:left;transition:transform .2s;position:relative}.card:hover{transform:translateY(-3px);filter:none;box-shadow:0 6px 20px #0001}.card img{display:block;width:100%;aspect-ratio:1;object-fit:cover}.desc{padding:12px;line-height:1.55}.name{height:3.1em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.badge{background:#ed2424;color:white;font:bold 12px Arial;padding:2px 4px;border-radius:4px;margin-right:5px}.cost{color:var(--red);font-size:23px;font-weight:bold;margin-top:9px}.cost small{font-size:14px}.cost span{float:right;color:#999;font:12px/34px Arial}footer{text-align:center;color:#999;padding:32px;font-size:12px}
+dialog{padding:0;border:none;border-radius:16px;width:min(94vw,430px);max-height:92dvh;overflow:auto;color:#272124}dialog::backdrop{background:#100708a8;backdrop-filter:blur(4px)}.bar{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;background:white;z-index:3;padding:15px 18px;font-weight:bold;border-bottom:1px solid #eee}.bar button{font:24px Arial;width:30px}.pad{padding:18px;line-height:1.65}.wide{width:100%;height:48px;margin-top:12px}.pic{width:100%;height:min(36vh,320px);object-fit:cover;display:block}.review{padding:13px 0;border-top:1px solid #eee}.review small{color:#888;display:block}.chat{background:#efefef;padding:18px 14px;min-height:280px}.bubble{display:flex;align-items:start;gap:10px;margin:0 0 16px;animation:appear .25s}.bubble img{width:38px;border-radius:7px}.bubble span{background:white;border-radius:6px;padding:9px 12px;line-height:1.6;max-width:80%;text-align:left}.me{justify-content:end}.me span{background:#a4ed76}.hint{text-align:center;color:#888;font-size:13px;margin:10px}.outline{border:1px solid #ccc;border-radius:30px}.cam{position:relative;isolation:isolate;background:black;color:white;font:14px monospace}.cam img{display:block;width:100%}.cam:after{z-index:1}.cam label{position:absolute;left:15px;bottom:12px}.night{background:#0b0d0c;color:#ddd}.night .bar{background:#121613;border-color:#333}.night::backdrop{background:#000f}.shock{position:fixed;inset:0;background:#000 center/cover no-repeat;animation:hit .13s infinite alternate;z-index:10}.end{padding:45px 24px;line-height:2;text-align:center;font-family:SimSun,serif}.end h2{color:#d61919;letter-spacing:5px}@keyframes hit{from{transform:scale(1.05) translate(-1%,1%)}to{transform:scale(1.26) translate(2%,-2%);filter:contrast(1.8) brightness(1.3)}}@keyframes appear{from{opacity:0;transform:translateY(7px)}}@media(max-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}.actions{gap:14px}.actions button{font-size:0}nav{gap:30px}}@media(max-width:720px){.row{flex-wrap:wrap;height:auto;padding:12px 0;gap:12px}.logo{font-size:23px}.logo svg{width:34px;height:34px}form{order:4;flex-basis:100%;max-width:none;height:38px}nav span{display:none}nav{gap:23px}nav button{height:36px;font-size:15px}.hero{height:210px;margin-top:12px;border-radius:10px}.hero img{width:68%;right:-16%;height:100%;object-fit:cover}.hero .ghost{right:32%;width:30%}h1{font-size:clamp(30px,8vw,48px);letter-spacing:1px}.sub{font-size:12px;letter-spacing:0}.tag,.tag b{font-size:11px;letter-spacing:0}.tag{gap:5px}.cta{gap:8px;margin-top:16px}.cta strong{font-size:20px}.cta button{font-size:13px;height:34px;padding:0 13px}.live{font-size:9px;top:10px;right:9px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.line{margin:18px 0 12px}.line b{font-size:18px}.desc{padding:9px;font-size:14px}.cost span{font-size:11px}.cost{font-size:20px}.copy{margin-left:4%}}
+#notice img{width:48px;border-radius:8px}#notice small{color:#999}#warning{background:#191718;color:#fff;border:1px solid #493638;max-width:92vw;padding:clamp(21px,5vw,34px);box-shadow:0 20px 70px #0008}
+#warning::backdrop{background:#0e0b0cf7}
+#warning h2{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:25px}
+#warning svg{width:31px;height:31px;color:#ff5757}
+#warning p{font-size:16px;line-height:1.8;color:#e3dcdc;margin:10px 0}
+#warning p:last-of-type{font-size:14px;color:#c1b7b7;margin-bottom:18px}
+#warning .outline{border-color:#726367}
+#warning .outline:hover{color:white;background:#393234}
+#warning button:focus-visible{outline:2px solid white;outline-offset:3px}
+#hero.fresh{background:linear-gradient(110deg,#fff2da,#ffdacf 54%,#fff);color:#992013}
+.fresh h1{font-family:"Microsoft YaHei",sans-serif;font-weight:900;text-shadow:0 3px #fff;color:#d72314;letter-spacing:1px}
+.fresh .tag{color:#bb3420}.fresh .tag b{background:#dc2717}.fresh:after,.fresh .live,.fresh .ghost{display:none}
+.fresh img{filter:none;mask-image:linear-gradient(90deg,transparent,black 29%)}
+.record{display:flex;width:100%;align-items:center;gap:12px;text-align:left;padding:14px 0;border-top:1px solid #eee}
+.record img{width:62px;height:62px;border-radius:9px;object-fit:cover}
+.record span{flex:1}.record small,.muteline{display:block;font-size:13px;color:#858585}
+.parcel{position:relative;width:100%;display:block}.parcel img{width:100%;display:block}
+.parcel button{position:absolute;left:39%;bottom:13%;width:21%;height:14%;border:1px dashed #fff9;border-radius:7px;color:#fff}
+.parcel button:after{content:'＋';position:absolute;right:-11px;top:-10px;background:#1119;color:white;border-radius:50%;width:24px;line-height:24px}
+.slip{padding:14px;background:#fffdf6;border:1px dashed #aaa;line-height:1.9;margin:10px 0}
+.slip:before{content:'';display:block;height:26px;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 4px,#222 4px 5px,transparent 5px 9px,#222 9px 13px,transparent 13px 14px)}
+#trace{padding:10px 14px;margin-top:12px;text-align:left;background:#fff1e9;color:#902d18;border-radius:10px;width:100%;line-height:1.6}
+#trace[hidden]{display:none}.chat{min-height:0}
+
+.wrap{width:min(1090px,91%)}.hero{height:clamp(260px,24vw,310px)}.copy{margin-left:10%}
+#notice{position:fixed;z-index:50;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:13px;width:min(420px,calc(100vw - 24px));padding:15px 18px 19px;background:#ffffffef;backdrop-filter:blur(18px);border:1px solid #fff9;border-radius:21px;box-shadow:0 8px 32px #1b0a0a35;text-align:left;animation:dropIn .48s cubic-bezier(.2,.85,.28,1.1);touch-action:pan-x;color:#222}
+#notice span{flex:1;line-height:1.65;font-size:14px}#notice b{font-size:16px}#notice small{float:right;font-size:12px}#notice:after{content:"";position:absolute;bottom:6px;left:calc(50% - 19px);width:38px;height:4px;background:#ccc;border-radius:5px}
+#notice.leaving{transform:translate(-50%,-155%);transition:transform .27s ease-in;pointer-events:none}
+@keyframes dropIn{from{transform:translate(-50%,-155%)}to{transform:translate(-50%,0)}}
+@media(prefers-reduced-motion:reduce){#notice{animation:none}#notice.leaving{transition:none}}
+#trace{display:flex;width:min(650px,100%);margin:18px auto;align-items:center;justify-content:center;gap:14px;background:white;color:#292323;border:1px solid #eee;padding:13px 20px;text-align:left;box-shadow:0 3px 14px #3212}
+#trace img{width:46px;border-radius:50%}#trace span{flex:1}#trace small{display:block;color:#716968;font-size:14px}#trace em{font:14px Arial;color:#d82820}
+#d{width:min(94vw,554px);max-height:88dvh;overscroll-behavior:contain;margin:auto}
+#d .pad,#d .chat,#d .end{padding:22px clamp(16px,5vw,38px)}
+#d .chat{background:#f4f4f5}#d.night .chat{background:#101311}
+#d .bubble{font-size:16px;line-height:1.72;gap:12px;margin-bottom:18px}#d .bubble span{padding:10px 14px;max-width:81%;line-height:1.72;border-radius:12px}
+.night .bubble span{background:#272b29;color:#eeeeeb}.night .me span{background:#40543d}
+.portrait{display:grid;place-items:center;width:38px;height:38px;flex:none;background:#276baa;border-radius:9px;color:white;font-style:normal}.p2{background:#ad6430}.p3{background:#795684}.p4{background:#383838}
+.choices{padding:12px clamp(16px,5vw,38px) 20px}.choices button{margin-top:8px;height:auto;min-height:44px;padding:10px}.choices .outline{border-color:#bbb}
+#d .bar{padding:16px 22px;font-size:17px}#d .bar button{width:48px}#d .end{font:17px/1.9 "Microsoft YaHei",sans-serif;text-align:left}#d .end h2{text-align:center}
+#d .parcel,#d .cam{max-width:min(100%,51vh);margin:auto}#d .hint{margin:6px auto 15px}
+@media(max-width:720px){.wrap{width:92%}.hero{height:195px}.copy{margin-left:6%}#trace{padding:10px 12px;margin:12px auto;gap:10px}#trace img{width:36px}#trace small{font-size:13px}#trace em{font-size:12px}#d .bubble{font-size:15px}#d .bubble span{padding:9px 11px}#d .pad,#d .chat{padding:17px}}
+.scrollTip{display:block;position:absolute;right:18px;bottom:14px;font-size:12px;padding:6px 12px;color:white;background:#242424da;box-shadow:0 2px 8px #0002;border-radius:20px;z-index:5}
+.scrollTip:hover{color:white}
+#d .chat .bubble{animation:appear .16s ease-out}
+#d .bubble span{overflow-wrap:anywhere}
+#d .bubble img,#d .bubble i{margin-top:3px}
+#d .choices{padding-bottom:28px}
+#trace small{text-wrap:pretty}
+.draft{display:flex;align-items:center;gap:12px;padding:8px 0}.draft span{flex:1;line-height:1.6;background:#f4f4f5;color:#333;border-radius:9px;padding:10px 12px}.draft .red{flex:none;margin:0!important;padding:0 17px!important}.night .draft span{background:#272b29;color:#eee}#d .chat:empty{display:none}
+
+#d .bubble .thinking{color:#858585;font-size:14px;padding:12px 15px}
+.thinking i{display:inline-block;width:4px;height:4px;background:currentColor;border-radius:50%;margin-left:4px;animation:pulse 1s ease-in-out infinite}
+.thinking i:nth-child(2){animation-delay:.14s}.thinking i:nth-child(3){animation-delay:.28s}
+@keyframes pulse{50%{transform:translateY(-3px);opacity:.4}}
+#d .choices:empty{padding:0}#notice .preview{display:block;min-height:1.65em;font-style:normal}
+@media(prefers-reduced-motion:reduce){.thinking i{animation:none}}
+#d.threadView[open]{display:flex;flex-direction:column;height:min(86dvh,780px);overflow:hidden}
+#d.threadView .bar{flex:none;position:relative}
+#d.threadView .chat{display:block;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;min-height:0;flex:1;scrollbar-width:thin}
+#d.threadView .choices{flex:none;max-height:36dvh;overflow:auto;overscroll-behavior:contain;padding-bottom:14px}
+#d.threadView .choices:empty{padding:0}
+#d.threadView .bar .jumpLatest{position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);width:auto;background:#343434ed;color:white;border-radius:20px;font-size:12px;padding:7px 14px;white-space:nowrap}
+#d.threadView .chat .bubble{animation:none}
+#viewer{width:min(94vw,410px);padding:12px;background:white}#viewer::backdrop{background:#000c}
+.capture{background:#ededed;color:#151515;border-radius:9px;padding:10px 12px;font:14px/1.5 "Microsoft YaHei",sans-serif;text-align:left}
+.capture strong,.capture small{display:block;text-align:center}.capture strong{padding:6px 0;border-bottom:1px solid #ddd}.capture small{color:#787878;margin:10px auto;font-size:.9em}
+.snap{display:flex;align-items:start;gap:7px;margin:10px 0}
+.snap section{background:white;max-width:82%;border-radius:5px;padding:6px 9px}
+.snap.mine{flex-direction:row-reverse}.mine section{background:#9aea6c}
+#d .snap>img,.snap>img{width:2.2em;height:2.2em;border-radius:4px}
+.snap section img{width:min(41vw,185px);display:block;margin:0}
+.snap section:has(img){padding:0}
+.thumb{max-width:81%;background:white;padding:5px;border-radius:10px;overflow:hidden;color:#444}
+.thumb .capture{font-size:11px;pointer-events:none}
+#d .thumb .snap section img{width:98px}
+.thumb>small{display:block;font-size:12px;padding:5px 0 2px}
+
+
+
+
+
+#d .newMsg{background:#fff0ed;color:#bc2420;border-radius:16px;animation:appear .3s}
+
+#d{--option-bg:#fff;--option-fg:#2d2d2d;--option-line:#cfcfcf}
+#d.night,#warning{--option-bg:#202020;--option-fg:#eee;--option-line:#626262}
+:is(#warning,#d .choices,#d .end,#d .pad:has(.wide ~ .wide),#d .pad:has(#ping)) button.wide{
+background:var(--option-bg);color:var(--option-fg)!important;border:1px solid var(--option-line);border-radius:22px;font-weight:400;box-shadow:none;padding-inline:14px;filter:none}
+:is(#warning,#d) button.wide:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+:is(#warning,#d) button.wide:active{transform:scale(.99)}
+#warning button.wide.red{--option-bg:#df1926;--option-fg:white;--option-line:#df1926}
+#warning button.wide.red:hover{--option-bg:#c61520}
+
+#d #ping .newMsg{--option-fg:#bb101d;--option-bg:#fff0f0;--option-line:#ed777e;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px}
+#d #ping .newMsg::before,.urgentDot::before{content:"";width:9px;height:9px;display:inline-block;border-radius:50%;background:#ef1425;box-shadow:0 0 0 4px #e3142114;flex:none}
+#d #ping .newMsg:hover{--option-bg:#ffe2e2}
+.urgentDot::before{margin-right:9px;vertical-align:2px}
+#d .urgentDot{color:#ff767c}
+</style>
+<dialog closedby="none" id="warning" aria-labelledby="warningTitle" aria-describedby="warningText warningTips">
+<h2 id="warningTitle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10.3 4a2 2 0 0 1 3.4 0l8 14a2 2 0 0 1-1.7 3H4a2 2 0 0 1-1.7-3zM12 9v5m0 3v.1"/></svg>惊吓预警</h2>
+<p id="warningText">本游戏含突然贴近屏幕的恐怖人脸、剧烈晃动的画面，以及突发的电话铃声和敲门声。</p>
+<p id="warningTips">请先调低音量。静音后仍会出现惊吓画面。如果感到不适，请随时关闭页面。</p>
+<button class="red wide" onclick="enterGame(false)">我已了解，开启声音进入</button>
+<button class="outline wide" autofocus onclick="enterGame(true)">静音进入</button>
+</dialog><header><div class=wrap><div class=row><button class=logo onclick="filterBy(0)"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="currentColor"/><path fill="white" d="M24 39 9 24C0 12 16 4 24 15 32 4 48 12 39 24Z"/><path stroke="#e51c25" stroke-width="2.5" fill="none" d="M15 19h18l-2 8H18l-4-11h-3M20 30v2m8-2v2"/></svg>拼多多</button><form onsubmit="event.preventDefault();search()"><i id=glass></i><input id=q placeholder="搜索商品" autocomplete=off><button>搜索</button></form><div class=actions id=tools></div></div><nav id=nav></nav></div></header>
+<main class=wrap><button id=trace hidden onclick="resume()"></button><section class="hero fresh" id=hero onclick="detail(stage>=5?2:0)"><div class=copy><div class=tag><i></i>限时秒杀 <b id=timer>00:14:44</b></div><h1>深夜拼单</h1><div class=sub>复古拨盘电话机 · 仅剩 1 件</div><div class=cta><strong><small>¥ </small>0.01</strong><button class=red>立即参团　›</button></div></div><div class=live>LIVE</div></section>
+<div class=line><b id=heading>猜你喜欢</b><button onclick="rotate()" id=refresh>换一批</button></div><div class=grid id=grid></div></main><footer>虚构恐怖 ARG　·　含突发惊吓及音效　·　无真实交易　·　<button onclick="reset()">重置进度</button></footer><dialog id=d></dialog><dialog id=viewer aria-label="聊天截图"></dialog>
+<script>
+const images=['images/5f26bd26ad5fc817.jpg','images/ea34dc493923ac34.jpg','images/6df5dffcc0488298.jpg','images/82522622af79e497.jpg','images/27c28288d68901f3.jpg','images/cc0e28652cd2f665.jpg','images/1662329558d6b812.jpg','images/dcb10233b373b43c.jpg','images/80b9da21dcb45168.jpg','images/84e15dadd16edf3d.jpg','images/231224f593a1ce2b.jpg','images/bda0033bab0793f7.jpg','images/496a71cf62ee4619.jpg']
+const $=id=>document.getElementById(id),d=$('d'),img=(n,c='')=>'<img class="'+c+'" src="'+images[n]+'">',icon=p=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+p+'"/></svg>'
+$('hero').insertAdjacentHTML('afterbegin',img(0)+img(10,'ghost'))
+$('glass').innerHTML=icon('M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0')
+$('refresh').insertAdjacentHTML('afterbegin',icon('M3 10A9 9 0 0 1 19 6l2 3m0-6v6h-6M21 14A9 9 0 0 1 5 18l-2-3m0 6v-6h6'))
+const goods=[
+['丹东九九红颜草莓 新鲜现摘大果整箱装','15.8','10万+','百亿补贴','生鲜 水果','下面一层也挨个看了，就坏了一颗。'],
+['小狗毛绒棉拖鞋 冬季家居厚底防滑情侣款','9.9','8.6万','限时秒杀','鞋包 家居','买大一码刚好，我家狗叼走一只，找半天。'],
+['复古红色拨盘电话机 家用有线固定座机','69.9','317','同城','家电 数码 电话','给出租屋配的，拨号盘转起来有点紧。'],
+['宿舍小电锅 多功能不粘锅一人食煮面锅','26.9','6万+','百亿补贴','家电','低档煮面得等会儿，好在洗起来方便。'],
+['广西砂糖橘 皮薄多汁当季新鲜水果整箱','8.88','10万+','产地直发','生鲜 水果','个头小，坐那儿看个电视剥了半袋。'],
+['无线蓝牙耳机 半入耳式超长续航降噪','39.9','5.1万','百亿补贴','数码','地铁上听歌还行，打电话那头说听不清。'],
+['四季通用猫窝 加厚可拆洗深睡圆窝','18.6','3万+','热卖','宠物 家居','窝放了三天了，它还睡装窝的纸箱子。'],
+['粉色郁金香鲜花花束 昆明基地直发','19.9','2.4万','包邮','鲜花 生鲜','给我妈买的，她把照片换成微信头像了。'],
+['纯棉洗脸毛巾 柔软吸水家用装','6.8','9万+','限时秒杀','家居','洗过两次了，没掉毛。']]
+let list,cat=0,stage=0,muted=false,order=-1,ending=0,arrived=false,browseMs=0
+try{[stage,order,ending,arrived=false]=JSON.parse(localStorage.getItem('echoStoryV1'))||[0,-1,0]}catch{}
+function save(){haunt();try{localStorage.setItem('echoStoryV1',JSON.stringify([stage,order,ending,arrived]))}catch{}buttons()}
+function advance(n){stage=Math.max(stage,n);save()}
+function reset(){clearDelivery();arrived=false;browseMs=0;$('notice')?.remove();clue={chatVersion:2,line:"",driver:false,echo:false,seen:false,confront:false,step:"",intro:false};remember();stage=ending=0;order=-1;save();closeD();filterBy(0)}
+function buttons(){$('tools').innerHTML=['M3 4h18v14H10l-5 3v-3H3zM7 11h.2m4.7 0h.2m4.7 0h.2','M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21a9 8 0 0 1 18 0','M3 9h4l6-5v16l-6-5H3z'+(muted?'M17 10l5 5m0-5-5 5':'M17 8q4 4 0 8M20 5q6 7 0 14')].map((p,i)=>'<button title="'+['消息','个人中心',muted?'打开声音':'静音'][i]+'" onclick="'+['chat()','orders()','mute()'][i]+'">'+icon(p)+['消息'+(stage||!arrived?'':'<sup>1</sup>'),'个人中心',''][i]+'</button>').join('')}
+const cats=['推荐','百亿补贴','限时秒杀','生鲜','家居','数码','鞋包','家电','宠物','鲜花']
+function filterBy(i){cat=i;$('q').value='';list=[0,1,3,4,5,6,2,7,8].filter(j=>!i||goods[j].slice(3,5).join('').includes(cats[i]));draw()}
+function draw(){$('nav').innerHTML=cats.map((x,i)=>'<button class="'+(cat===i?'on':'')+'" onclick="filterBy('+i+')">'+x+'</button>').join('')+'<span>✓　全场包邮　　✓　退货包运费</span>';$('hero').hidden=!!cat;$('hero').style.display=cat?'none':'flex';$('heading').textContent=cat===-1?'搜索结果':cat?cats[cat]:'猜你喜欢';$('refresh').style.visibility=list.length>1?'visible':'hidden';$('grid').innerHTML=list.map(j=>{let [name,price,count,badge]=goods[j];return '<button class=card onclick="detail('+j+')">'+img(j)+'<div class=desc><div class=name><span class=badge>'+badge+'</span>'+name+'</div><div class=cost><small>¥</small>'+price+'<span>已拼'+count+'件</span></div></div></button>'}).join('')||'<button onclick="filterBy(0)">没找到商品，返回推荐 ›</button>';haunt()}
+function search(){let v=$('q').value.trim();if(!v)return filterBy(0);cat=-1;list=goods.flatMap((g,i)=>g.join('').includes(v)?[i]:[]);draw()}
+function rotate(){list.push(...list.splice(0,Math.min(4,list.length-1)));draw()}
+const progress=['','继续对话','查看投递照片','查看小满的消息','查看门铃记录','继续调查','查看来电','查看签收结果']
+function haunt(){
+$('trace').onclick=resume;$('q').placeholder='搜索商品';let late=stage>=5,h=$('hero')
+h.classList.toggle('fresh',!late)
+h.querySelector('img').src=images[late?2:0]
+h.querySelector('h1').textContent=late?'深夜拼单':'春日鲜果节'
+h.querySelector('.sub').textContent=late?'红色电话机 · 已送到门口':'丹东红颜草莓 · 产地直发'
+h.querySelector('strong').innerHTML=late?'<small>¥ </small>69.9':'<small>¥ </small>15.8'
+h.querySelector('button').textContent=late?'查看订单　›':'立即抢购　›'
+h.onclick=()=>late?resume():detail(0)
+$('trace').hidden=!stage&&!arrived
+$('trace').textContent='消息中心　·　'+progress[stage]+'　›'
+document.title=late?'(1) 你家里有人 · 拼多多':'拼多多 · 限时秒杀'
+if(!stage&&arrived){$('trace').innerHTML=img(7)+'<span><b>小满</b>　<small>有一条未读消息</small></span><em>查看消息 ›</em>'}
+if(!cat)$('heading').textContent=late?'你家里也有':'猜你喜欢'
+if(!list)return
+let el=$('grid').children[list.indexOf(2)]
+if(el&&late){el.querySelector('img').src=images[11];el.querySelector('.name').innerHTML='<span class=badge>刚刚</span>卧室衣柜 · 距你 1 米'}
+}
+buttons();filterBy(0)
+$('warning').addEventListener('cancel',e=>e.preventDefault())
+$('warning').showModal()
+function enterGame(silent){
+if(muted!==silent)mute()
+$('warning').close();if(order>=0&&!stage&&!arrived){waitingForReturn=true;queueDelivery()}
+}
+let waitingForReturn=false, dueAt=0, alarm=0,returnBanner=false
+function clearDelivery(){
+ clearTimeout(alarm);dueAt=0;waitingForReturn=false;returnBanner=false
+ $('notice')?.remove()
+}
+function queueDelivery(){
+ if(order<0||$('warning').open)return
+ if(waitingForReturn&&!d.open){
+   waitingForReturn=false
+   dueAt=Date.now()+5000
+ }
+ if(returnBanner&&!document.hidden&&!d.open){returnBanner=false;showBanner()}
+ if(!dueAt)return
+ clearTimeout(alarm)
+ if(Date.now()<dueAt){alarm=setTimeout(queueDelivery,dueAt-Date.now());return}
+ if(document.hidden||d.open)return
+ dueAt=0
+ arrived=true
+ save()
+ showBanner()
+}
+d.addEventListener('close',queueDelivery)
+document.addEventListener('visibilitychange',queueDelivery)
+window.addEventListener('pageshow',queueDelivery)
+window.addEventListener('focus',queueDelivery)
+function showBanner(){
+if($('notice'))return
+const t=document.createElement('button')
+t.id='notice'
+t.setAttribute('aria-live','polite')
+const preview=stage?'还在吗？方便回我一下吗？':'你好呀，我之前住414。方便吗？'
+t.innerHTML=img(7)+'<span><small>刚刚</small><b>小满</b><em class=preview>'+preview+'</em></span>'
+
+document.body.append(t);t.title='点击查看，向上滑动收起';t.onkeydown=e=>{if(e.key==='Escape')hide()}
+const hide=()=>{t.classList.add('leaving');setTimeout(()=>t.remove(),300)}
+t.onclick=()=>{if(!t.classList.contains('leaving')){t.remove();chat()}}
+let y
+t.onpointerdown=e=>{y=e.clientY;t.setPointerCapture(e.pointerId)}
+t.onpointerup=e=>{if(y-e.clientY>24)hide()}
+
+fx(790,790,.14,.09)
+setTimeout(()=>{if(t.isConnected)fx(1040,1040,.2,.07)},115)
+}
+let seconds=884;setInterval(()=>{if($('warning').open)return;if(--seconds<0)seconds=884;$('timer').textContent='00:'+String(Math.floor(seconds/60)).padStart(2,0)+':'+String(seconds%60).padStart(2,0)},1000)
+
+let ac,master,tasks=[]
+function unlock(){try{if(!ac){ac=new AudioContext();master=ac.createGain();master.gain.value=muted?0:.44;master.connect(ac.destination)}if(ac.state==='suspended')ac.resume()}catch{}}
+document.addEventListener('click',unlock,true)
+function mute(){muted=!muted;if(master)master.gain.value=muted?0:.44;buttons();if($('vol'))$('vol').textContent=muted?'开声音':'静音'}
+function fx(hz,end,len,level=.2,type='sine',pan=0){
+if(!ac||muted)return
+let t=ac.currentTime,g=ac.createGain(),s=ac.createStereoPanner(),a
+s.pan.value=pan
+if(type==='noise'){a=ac.createBufferSource();let b=ac.createBuffer(1,Math.ceil(ac.sampleRate*len),ac.sampleRate),data=b.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;a.buffer=b;let f=ac.createBiquadFilter();f.type='bandpass';f.frequency.setValueAtTime(hz,t);f.frequency.exponentialRampToValueAtTime(end,t+len);a.connect(f);f.connect(g)}
+else{a=ac.createOscillator();a.type=type;a.frequency.setValueAtTime(hz,t);a.frequency.exponentialRampToValueAtTime(end,t+len);a.connect(g)}
+g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(level,t+.009);g.gain.exponentialRampToValueAtTime(.0001,t+len);g.connect(s);s.connect(master);a.start();a.stop(t+len)}
+function knock(side){fx(185,56,.43,.8,'sine',side);fx(840,130,.22,.46,'noise',side)}
+function later(n,f){tasks.push(setTimeout(f,n))}
+function stop(){tasks.forEach(clearTimeout);tasks=[];if(master){master.disconnect();master=ac.createGain();master.gain.value=muted?0:.44;master.connect(ac.destination)}}
+function closeD(){stop();d.close();queueDelivery()}
+d.addEventListener('cancel',stop)
+function show(title,html,dark=false){d.onscroll=null;
+if($('notice')&&!$('notice').classList.contains('leaving'))returnBanner=true;$('notice')?.remove();stop();d.className=dark?'night':'';d.innerHTML='<div class=bar><button onclick="closeD()">‹</button>'+title+'<button style="font-size:12px;width:48px" id=vol onclick="mute()">'+(muted?'开声音':'静音')+'</button></div>'+html;if(!d.open)d.showModal();d.scrollTop=0}
+const btn=(label,action,alt=false)=>'<button class="wide '+(alt?'outline':'red')+'" onclick="'+action+'">'+label+'</button>'
+const bubble=(s,m=false)=>'<div class="bubble '+(m?'me':'')+'">'+(m?'':img(7))+'<span>'+s+'</span></div>'
+function detail(i){
+let [name,p,c,b,,review]=goods[i]
+if(i===2&&stage>=5)return resume()
+show('商品详情',img(i,'pic')+'<div class=pad><div class=cost>¥'+p+'<span>已拼'+c+'件</span></div><b>'+name+'</b><p>包邮　·　48小时内发货　·　退货包运费</p><div class=review><small>匿名买家　昨天</small>'+review+'</div>'+btn('¥'+p+'　参与拼单','join('+i+')')+'</div>')}
+function join(i){clearDelivery();waitingForReturn=!arrived&&!stage;order=i;save();show('拼单成功','<div class=pad>'+goods[i][0]+'<p>配送地址　槐荫里 4 栋 414 室</p><div class=review>预计明天发货，发货后可在个人中心查看物流。</div>'+btn('继续逛逛','closeD()')+'</div>')}
+const row=(i,title,sub,action)=>'<button class=record onclick="'+action+'">'+img(i)+'<span>'+title+'<small>'+sub+'</small></span>›</button>'
+function orders(){show('个人中心','<div class=pad><b>我的订单</b><p>收货地址　槐荫里 4 栋 414 室</p>'+(order>=0?row(order,goods[order][0],'待发货','detail('+order+')'):'')+row(8,'家用毛巾套装','已签收　今天 16:31','other(0)')+row(1,'小狗毛绒棉拖鞋','已签收　今天 18:15','other(1)')+btn(stage?progress[stage]:'消息中心','resume()')+btn('地址包裹记录','parcels()',true)+'</div>')}
+function doneReading(key){
+ const length=scripts[key]().length
+ return (clue.read?.[key]||0)>=length||Object.values(clue.logs||{}).some(log=>log.some(([id])=>id===key+':'+(length-1)))
+}
+function nextScene(){
+ if(stage<2)return clue.intro?['查看投递凭证',logistics]:['继续对话',chat]
+ if(stage===7)return ['查看结局',finish]
+ if(stage===6){
+ if(clue.step==='safe')return ['查看取件进度',safe]
+ if(clue.step==='reject')return ['回到卧室',reject]
+ if(clue.step==='loopCall')return ['继续三方通话',loopCall]
+ return ['查看插拨来电',ring]
+}
+ if(doneReading('truth'))return ['查看插拨来电',ring]
+ if(stage===5){
+  if(clue.confront||clue.read?.truth||doneReading('real'))return ['继续追问小满',truth]
+  if(clue.read?.real||doneReading('second'))return ['继续与小满通话',real]
+  if(clue.watched||clue.seen)return ['查看同步消息',second]
+  return ['播放 18:26 门铃录像',archive]
+ }
+ if(stage===4){
+  if(!doneReading('comparePics')&&!clue.echo)return ['继续核对截图',comparePics]
+  return ['播放 18:26 门铃录像',archive]
+ }
+ if(stage===3&&doneReading('incoming'))return ['回小满的聊天核对时间',comparePics]
+ return ['查看小满的消息',incoming]
+}
+function advanceStory(){nextScene()[1]()}
+function resume(){
+ const back={intro,firstReply,closet,courier,driverLog,incoming,comparePics,echoes,second,real,truth}
+ if(stage<7&&Object.hasOwn(back,clue.step)&&!doneReading(clue.step))return back[clue.step]()
+ if(stage===1&&doneReading('closet'))return logistics()
+ if(stage===1&&!clue.intro&&doneReading('firstReply'))return firstReply()
+ if(stage===2&&!clue.step)return logistics()
+ advanceStory()
+}
+let clue={line:'',driver:false,echo:false,seen:false,confront:false,step:'',intro:false}
+try{Object.assign(clue,JSON.parse(localStorage.getItem('echoNotes'))||{})}catch{}
+function remember(){try{localStorage.setItem('echoNotes',JSON.stringify(clue))}catch{}}
+function face(who){return who===0?img(7):'<i class="portrait p'+who+'">'+['','周','禾','林','录'][who]+'</i>'}
+const people=['小满','周师傅 · 派送员','小禾','林小满 · 房东留的号码','卧室旧手机']
+function say(who,text){return '<div class="bubble '+(who===-1?'me':'')+'">'+(who===-1?'':face(who))+'<span>'+text+'</span></div>'}
+const scripts={intro:()=>[[9,'今天　18:32　通过槐荫里业主群联系'],'你好呀，我叫小满，之前租的414。','房东说你刚搬进来。厨房窗户底下那个阀记得拧紧，晚上老滴水。',[-1,'原来是那儿响啊。我昨晚找了半天。'],'我那会儿也找了好久。','对了，我妹给我寄了个箱子，可能还填的老地址。','快递显示放门口了。你那边有收到通知吗？'],
+firstReply:()=>[[-2,clue.line],(clue.line||'').includes('不方便')?'嗯嗯，我自己联系快递员。':(clue.line||'').includes('地址')?'我刚翻出来了，写的是槐荫里4栋414。':'难怪，收件电话留的是我的。','运单尾号6812，里面是我妈店里那台红电话。','我把快递员拍的照片转给你了。',[9,'林小满分享了投递凭证　·　尾号 6812'],(clue.line||'').includes('不方便')?'我给师傅发消息了，问他能不能回去取。':'方便的话，能帮我看一眼门口的箱子吗？看看单号是不是6812结尾的。','对了，卧室那个大衣柜还在吗？'],
+closet:()=>([[-2,'没搬。你落东西了？'],'最底下那个抽屉有个旧手机，屏碎了，用不了。你见过吗？',[-1,'最底下那个抽屉是不是卡住了？我搬来那天就没拉开。'],'别拉那个抽屉！',[9,'小满撤回了一条消息'],'想起来了，手机让我妹拿走了。',(clue.line||'').includes('不方便')?'对了，照片里那扇门你认得吗？':'快递那张照片我放大看了，单号糊成一片。']),
+courier:()=>[[9,'运单 6812　·　18:24 已投递'],[-1,'师傅，尾号6812那件，您放哪儿了？'],'槐荫里4栋414，门垫上。','我照面单打的电话，收件人说放门口，我拍完照就走了。',[-1,'那后来有人拿走吗？'],'这我可没看见。下楼以后又接了个电话，让我送进屋。我没回去。','怪就怪在，刚接起来那几秒，我以为按到通话回放了。'],
+driverLog:()=>[[-2,'为什么像回放？'],'你看，我把两段通话记录转给你了。',[9,'18:23:51　呼出　面单号码　00:09'],[3,'师傅，放门口就行。豆豆，下来！别踩我！'],[9,'18:25:07　呼入　同一号码　00:12'],[3,'师傅，放门口就行。豆豆，下来！别踩我！'],[9,'杂音持续三秒'],[3,'……送进来。'],'连猫叫那一声都在同一个地方。',[-1,'第二通您确定是她本人吗？'],'这我哪儿敢说。我只认得号码。'],
+incoming:()=>([[9,'今天　18:36'],(clue.line||'').includes('不方便')?'要是有人说来取件，先别开门。':'等等，先别开门，尾号不用看了。','我妹也给我发了张照片。',[8,'p0'],'你看，连箱子歪的角度都一样。','她六点十九发的图，可周师傅六点二十四才送到啊。']),
+comparePics:()=>([[-2,'你妹怎么比快递员还早到？'],'她在那附近上班，我以为她下班顺路去了一趟。','等下，我问问她。',[9,'两分钟后'],'她说她就在4栋楼下等车，连单元门都没进。','她非说是我发的图，还截给我看了。',[8,'p1'],[-1,'你俩手机上，怎么都是对方发的照片？'],'我也想不通。她刚又翻了下通话记录。','六点二十六，有人用我的号打给她，叫她上414拿箱子。','她没上去。你家门铃能看那一分钟的回放吗？']),
+echoes:()=>([[-2,'她怎么知道电话是你打的？'],'她说刚接起来，听筒里就传来三下敲门声。','隔了一小会儿，又敲了两下。','小时候我晚自习回来怕吵醒我妈，就这么敲，让她悄悄给我开门。','所以她一听就问，姐，你又回414了？','可我那会儿在自己家揉面，手机搁客厅充电呢。','有一回店里两部电话同时响，接起来也是这几下。我妈把两个听筒扣在一起，声音才停。']),
+second:()=>([[9,'卧室旧手机已加入家庭监控　设备名：小满的旧手机'],[-1,'门铃画面怎么跳到卧室了？柜子里有台手机？'],'嗯。',[-1,clue.sent?.closet?'你刚不是说你妹拿走了？':'那是谁在用这台手机？'],'你开一下柜门。太黑了。',[-1,'你在用哪台手机跟我说话？'],[9,'卧室旧手机　·　同步消息'],[4,clue.line],[9,'这条消息和你刚才发给小满的一模一样。']]),
+real:()=>([[9,'房东留的号码　·　通话转写'],'喂？取件的师傅吗？',[-1,'我是现在住414的。你刚才让我开衣柜。'],'等下，我把火关了。豆豆下去，烫！','……你说衣柜？你加的是群里那个郁金香头像吧？',[-1,'对，她说是以前住414的。'],'她有没有跟你提过揉面的事？我妈走那天，我两手都是面，没接到她最后一通电话。','后来店里那台电话响了。我总想着，再听一句也行。到最后，我那些年说过的话，它比我记得还清楚。','我搬走那天把旧手机锁柜子里了。那手机还登着我的号。我怕它找我，又舍不得把我妈最后那条消息删了。']),
+truth:()=>([[-2,'你知道它在找下一个人？'],'我搬走前把电话送回店里，连线都剪了。我妹昨天给我看了聊天记录。是我叫她寄回去的。可我压根没发过。','你开门了吗？',[-1,'我没动。门铃拍到有人从里面开了门。'],'我搬走那天，也看见一个我站在门口送我。她还说，路上慢点。','我一直没敢问我妹，那天去车站接我的时候，她接到的是哪一个。',[9,'呼叫等待　·　卧室分机'],[4,'能不能帮我找个快递？']])}
+if(!clue.chatVersion){
+ clue.chatVersion=2
+ if(stage>=2){
+  clue.step=''
+  if(stage===4&&!clue.echo&&!clue.read?.comparePics&&!clue.read?.echoes)stage=3
+  if(clue.logs?.[0])clue.logs[0]=clue.logs[0].filter(([id])=>/^(intro|firstReply|closet|second):/.test(id))
+  if(clue.logs?.[1])delete clue.logs[1]
+  if(clue.logs?.[2])delete clue.logs[2]
+  if(clue.logs?.[3])delete clue.logs[3]
+  if(clue.read)delete clue.read.updates
+  save()
+ }
+ if(clue.logs?.[0])for(let entry of clue.logs[0])if(entry[0]==='intro:5')entry[1]=scripts.intro()[5]
+ remember()
+}
+if(!clue.textChat){
+ for(const history of Object.values(clue.logs||{})){
+  for(const entry of history){
+   const [key,index]=entry[0].split(':')
+   if(['incoming','comparePics','echoes','second','real'].includes(key)){
+    const item=scripts[key]()[index]
+    if(typeof item==='string'||item?.[0]===9)entry[1]=item
+   }
+  }
+ }
+ clue.textChat=true
+ remember()
+}
+if(!clue.deliveryContext){
+ for(const history of Object.values(clue.logs||{})){
+  for(const entry of history){
+   const [key,index]=entry[0].split(':')
+   if(['intro','firstReply','closet','courier','driverLog','incoming','real','second'].includes(key)){
+    let replacement=scripts[key]()[index]
+    if(replacement!==undefined)entry[1]=replacement
+   }
+  }
+ }
+ clue.deliveryContext=true
+ remember()
+}
+if(!clue.knockStory){
+ for(const entry of clue.logs?.[0]||[]){
+  const [key,index]=entry[0].split(':')
+  if(key==='comparePics'||key==='echoes')entry[1]=scripts[key]()[index]
+ }
+ clue.knockStory=true
+ remember()
+}
+if(stage===3&&(clue.echo||clue.read?.echoes||doneReading('comparePics'))){stage=4;save()}
+clue.driver=doneReading('driverLog')
+clue.echo=doneReading('echoes')
+remember()
+if(!clue.photoBridgeV2){
+ for(const entry of clue.logs?.[0]||[]){
+  const [key,n]=entry[0].split(':')
+  if(key==='incoming'||key==='closet'||(key==='firstReply'&&n==='5'))entry[1]=scripts[key]()[n]
+ }
+ if(clue.read?.closet===6){
+  const log=clue.logs?.[0],at=log?.findIndex(([id])=>id==='closet:5')
+  if(at>=0)log.splice(at+1,0,['closet:6',scripts.closet()[6]])
+  clue.read.closet=7
+ }
+ clue.photoBridgeV2=true
+ remember()
+}
+function transcript(who){
+ clue.logs??={}
+ if(!clue.logs[who]){
+  const history=clue.logs[who]=[]
+  const previous=[['intro','firstReply','closet','incoming','comparePics','echoes','second'],['courier','driverLog'],[],['real','truth']][who]
+  for(const k of previous){
+   let count=Math.max(clue.read?.[k]||0,clue.sent?.[k]||0)
+   if(k==='intro'&&clue.line)count=scripts.intro().length
+   if(k==='firstReply'&&clue.intro)count=scripts.firstReply().length
+
+   if(count)scripts[k]().slice(0,count).forEach((x,i)=>history.push([k+':'+i,x]))
+  }
+ }
+ return clue.logs[who]
+}
+function thread(key,who,lines,opts,night=false){
+if(['comparePics','truth','echoes'].includes(key)&&!clue.read?.[key]&&!clue.sent?.[key]&&!clue.chosen?.[key]){
+ lines[0]=[-1,lines[0][1]]
+}
+clue.step=key;remember()
+function renderTurn(justSent=-1){
+let sent=clue.sent?.[key]||0
+let next=lines.findIndex((x,i)=>Array.isArray(x)&&x[0]===-1&&i>=sent)
+let visible=next<0?lines:lines.slice(0,next)
+const messageHtml=x=>typeof x==='string'?say(who,x):x[0]===8?fileBubble(x[1]):x[0]===9?'<div class=hint>'+x[1]+'</div>':say(x[0]===-2?-1:x[0],x[1])
+const readKey=key||'updates'
+const history=transcript(who)
+function storeLine(i){
+ const id=readKey+':'+i
+ if(!history.some(entry=>entry[0]===id))history.push([id,visible[i]])
+}
+clue.read??={}
+let cursor=Math.max(justSent+1,sent,clue.read[readKey]||0)
+
+
+
+cursor=Math.min(cursor,visible.length)
+for(let i=0;i<cursor;i++)storeLine(i)
+remember()
+let body=history.map(entry=>messageHtml(entry[1])).join('')
+
+let menu=opts
+if(next<0&&['incoming','comparePics','echoes','driverLog','courier'].includes(key)&&stage>=5){
+ menu=[[nextScene()[0],'advanceStory()']]
+ if(!doneReading('driverLog')&&key==='courier')menu.push(['为什么像回放？','driverLog(true)'])
+ if(!clue.echo&&key==='comparePics')menu.push(['她怎么知道电话是你打的？',"choose('echoes')"])
+ if(!clue.driver&&key==='echoes')menu.push(['问问周师傅听见了什么','courier()'])
+}
+let actions=next<0?menu.map(([text,fn],i)=>btn(text,fn,i>0)).join(''):'<div class=draft><span>'+lines[next][1]+'</span><button class=red id=sendLine>'+(key==='real'||key==='truth'?'说这句':'发送')+'</button></div>'
+if(d.open&&d.classList.contains('threadView')&&d.dataset.who===String(who)){
+ stop()
+ d.classList.toggle('night',night)
+ const oldFeed=d.querySelector('.chat')
+ oldFeed.querySelector('.thinking')?.closest('.bubble').remove()
+ for(const [,item] of history.slice(oldFeed.children.length))oldFeed.insertAdjacentHTML('beforeend',messageHtml(item))
+ d.querySelector('.choices').replaceChildren()
+ d.querySelector('.jumpLatest')?.remove()
+}else{
+ show(people[who],'<div class=chat>'+body+'</div><div class=choices></div>',night)
+ d.classList.add('threadView')
+ d.dataset.who=who
+}
+const feed=d.querySelector('.chat'),choices=d.querySelector('.choices')
+const down=document.createElement('button')
+down.className='jumpLatest'
+down.textContent='回到最新消息 ↓'
+down.hidden=true
+d.querySelector('.bar').append(down)
+let follow=true
+feed.onscroll=()=>{
+ follow=feed.scrollHeight-feed.clientHeight-feed.scrollTop<24
+ down.hidden=follow
+}
+function align(){if(follow)feed.scrollTop=feed.scrollHeight}
+down.onclick=()=>{follow=true;align();down.hidden=true}
+function finishTurn(){
+choices.innerHTML=actions
+align()
+if(next>=0){
+$('sendLine').onclick=()=>{
+clue.sent??={}
+clue.sent[key]=next+1
+remember()
+renderTurn(next)
+}
+}
+
+}
+function markRead(){
+ storeLine(cursor)
+ clue.read[readKey]=++cursor
+ if(cursor===lines.length){if(key==='echoes')clue.echo=true;if(key==='driverLog')clue.driver=true}
+ remember()
+}
+function deliver(){
+ if(!feed.isConnected||!d.open)return
+ if(cursor>=visible.length){finishTurn();return}
+ const item=visible[cursor],sender=typeof item==='string'?who:item[0]
+ if(sender===8){
+   later(850,()=>{
+    feed.insertAdjacentHTML('beforeend',fileBubble(item[1]))
+    fx(760,670,.13,.07)
+    markRead();align();later(1250,deliver)
+   })
+   return
+  }
+  if(sender<0||sender===9){
+  feed.insertAdjacentHTML('beforeend',messageHtml(item))
+  markRead();align()
+  later(sender===9?330:100,deliver)
+  return
+ }
+ const message=typeof item==='string'?item:item[1]
+ const indicator=key==='real'||key==='truth'?'通话转写中':sender===4?'正在同步':'正在输入'
+ feed.insertAdjacentHTML('beforeend',say(sender,''))
+ const part=feed.lastElementChild.querySelector('span')
+ part.className='thinking'
+ part.innerHTML=indicator+'<i></i><i></i><i></i>'
+ align()
+ const wait=Math.min(2400,650+Array.from(message).length*44)+Math.random()*300
+ later(wait,()=>{
+  part.className=''
+  part.textContent=message
+  align()
+  markRead()
+  later(450+Math.random()*350,deliver)
+ })
+}
+align()
+deliver()
+}
+renderTurn()
+}
+function chat(){
+if(stage||arrived)clearDelivery();
+if(stage===6&&['reject','loopCall','safe'].includes(clue.step))return advanceStory()
+if(!stage&&!arrived)return show('消息中心','<div class=pad><p class=hint>暂无新消息</p>'+btn('继续逛逛','closeD()')+'</div>')
+if(stage===7)return finish()
+if(stage===0)advance(1)
+if(stage===1&&!clue.line)return intro()
+if(stage===1&&clue.step==='closet')return closet()
+if(stage===1&&!clue.intro)return firstReply()
+let lines=[]
+if(stage===2)return incoming()
+if(stage===3)return incoming()
+if(stage===4)return clue.step==='echoes'||clue.echo?echoes():comparePics()
+if(stage>=5&&stage<7)lines.push([9,'对方撤回了一条消息'],'还在吗','你把刚才那句话再说一遍行不行')
+thread('',0,lines,[[nextScene()[0],'resumeChat()'],['查看聊天中的线索','notes()']])
+}
+function intro(){
+thread('intro',0,scripts.intro(),replies.map((text,i)=>[text,'respond('+i+')']))
+}
+const replies=['没收到。写的什么地址？','我没接到快递电话啊。','我不方便代收，你直接联系快递员吧。']
+function choose(key){
+ const target={comparePics,truth,echoes}[key]
+ if(!target)return
+ clue.chosen??={}
+ clue.chosen[key]=true
+ remember()
+ target()
+}
+function respond(i){clue.line=replies[i];firstReply()}
+function firstReply(){thread('firstReply',0,scripts.firstReply(),[['没搬。你落东西了？','closet()'],['查看她发的投递凭证','logistics()'],['先不管了，继续逛','closeD()']])}
+function closet(){thread('closet',0,scripts.closet(),[['查看她发的投递凭证','logistics()']])}
+function resumeChat(){clue.step='';remember();advanceStory()}
+function notes(){
+let pending=''
+if(stage>=5&&stage<7){
+ if(!clue.driver)pending+=btn(doneReading('courier')?'向周师傅核实两通电话':'询问周师傅送件经过',doneReading('courier')?'driverLog()':'courier()',true)
+ if(!clue.echo)pending+=btn('追问小满敲门声的来历','echoes()',true)
+}
+let rows=row(7,'小满　·　业主群','运单尾号 6812','chat()')
+if(stage>=2)rows+=row(9,'周师傅　·　派送员',clue.driver?'已保存通话记录':'询问投递经过','courier()')
+if(stage>=3)rows+=row(7,'小满　·　聊天截图','查看聊天附件','mediaLog()')
+if(stage>=4)rows+=row(9,'414 智能门铃','查看各时段记录','doorEvents()')
+if(clue.seen)rows+=row(11,'门铃关联设备','卧室旧手机 · 在线','second()')
+show('消息记录','<div class=pad>'+pending+rows+btn(nextScene()[0],'resumeChat()')+'</div>')}
+function courier(){
+thread('courier',1,scripts.courier(),[['为什么像回放？','driverLog(true)'],[nextScene()[0],'advanceStory()']])}
+function driverLog(direct=false){
+const rows=scripts.driverLog();if(!direct&&!clue.read?.driverLog)rows[0][0]=-1
+thread('driverLog',1,rows,[[nextScene()[0],'advanceStory()'],['查看消息记录','notes()']])}
+function shot(i){
+const line=(side,text)=>'<div class="snap '+(side?'mine':'')+'">'+img(side?7-i:6+i)+'<section>'+text+'</section></div>'
+return '<div class=capture><strong>‹　　　 '+(i?'姐':'小禾')+'　　　 ···</strong><small>今天　18:19</small>'+line(0,img(9))+line(0,'箱子怎么又回来了？')+line(1,'你上楼了？')+'<small>今天　18:27</small>'+line(0,'没啊，我还在4栋楼下等车呢')+'</div>'
+}
+function enlarge(i){let v=$('viewer');v.innerHTML=shot(i)+btn('返回聊天','this.parentElement.close()',true);v.showModal()}
+function fileBubble(tag){
+let i=Number(tag[1])
+let content='<button class=thumb onclick="enlarge('+i+')" aria-label="放大截图">'+shot(i)+'<small>点击放大</small></button>'
+return '<div class="bubble fileMsg">'+face(0)+content+'</div>'
+}
+function incoming(){advance(3);thread('incoming',0,scripts.incoming(),[['你妹怎么比快递员还早到？',"choose('comparePics')"],['先问问快递员','courier()'],['再看一眼投递照片','logistics()']])}
+function comparePics(){advance(4);thread('comparePics',0,scripts.comparePics(),[['她怎么知道电话是你打的？',"choose('echoes')"],['翻一下我家的门铃记录','archive()'],['找周师傅核实','courier()']])}
+function echoes(){advance(4);thread('echoes',0,scripts.echoes(),[['查看门铃记录','archive()'],['问问周师傅听见了什么','courier()']])}
+function mediaLog(){if(!clue.logs?.[0]?.some(([,x])=>Array.isArray(x)&&x[0]===8))return incoming();
+let files=(clue.logs?.[0]||[]).filter(([,x])=>Array.isArray(x)&&x[0]===8)
+show('小满　·　聊天附件','<div class="pad chat">'+files.map(([,x])=>fileBubble(x[1])).join('')+btn(nextScene()[0],'advanceStory()')+(stage>=4&&!clue.echo?btn('核对敲门声','echoes()',true):'')+'</div>')
+}
+
+function second(){
+clue.seen=true
+thread('second',0,scripts.second(),[stage>=6||doneReading('real')?[nextScene()[0],'advanceStory()']:['拨打房东留的小满电话','real()'],['翻看之前的对话','notes()']],true)}
+function real(){
+if(stage>=6||doneReading('truth'))return advanceStory()
+thread('real',3,scripts.real(),[['你知道它在找下一个人？',"choose('truth')"],['问周师傅送件时的情况','courier()']],true)}
+function truth(){clue.confront=true
+thread('truth',3,scripts.truth(),[['查看插拨来电','ring()'],['找周师傅核实','courier()'],['再看一眼小满的截图','mediaLog()']],true)}
+function loopCall(){clue.step='loopCall';remember();show('三方通话　·　已关闭本机麦克风','<div class=pad id=loop>正在接入派送录音与卧室分机…</div>',true)
+let entries=['周师傅的录音　「师傅，放门口就行。」','卧室分机　「师傅，放门口就行。」','录音里的猫叫了一声。衣柜里也叫了一声。','两声，四声。最后像是几十只猫挤在同一口气里。','小满　「妈？」','有个年纪大些的女人叹了口气。','「面发好了。去忙吧，别守着电话了。」']
+entries.forEach((s,i)=>later(700+i*1650,()=>{fx(510+i*80,200,.6,.12,'noise',i%2?.7:-.7);$('loop').insertAdjacentHTML('beforeend','<p>'+s+'</p>');if(i===6)$('loop').innerHTML+=btn('结束通话','complete(4)');d.scrollTop=d.scrollHeight}))}
+
+function parcels(){show('地址包裹　·　今天','<div class=pad>槐荫里 4 栋 414 室<p class=muteline>'+'仅显示本人包裹'+'</p>'+row(1,'18:15　已签收','运单尾号 6182　·　本人','other(1)')+row(8,'16:31　已签收','运单尾号 6817　·　本人','other(0)')+(clue.intro?btn('查看小满分享的凭证','logistics()',true):btn('返回个人中心','orders()',true))+'</div>')}
+function other(i){show('签收详情',img(i?1:8,'pic')+'<div class=pad>'+goods[i?1:8][0]+'<p>收件人　本人　·　前台已取件</p>'+btn('查看同地址包裹','parcels()')+'</div>')}
+function logistics(){if(stage===7)return finish();if(stage===6&&['reject','loopCall','safe'].includes(clue.step))return advanceStory();clue.step="";remember();
+if(!stage||!clue.line)return chat()
+clue.intro=true;advance(2)
+show('林小满分享的投递凭证','<div class=pad><b>18:24　门口投递</b><p>收件人　林小满　·　运单尾号 6812<br>槐荫里 4 栋 414 室</p><p>周师傅　“放门垫上了，拍了照的。”</p><div class=parcel>'+img(9)+'</div><div id=ping></div>'+btn('问周师傅放在哪儿了','courier()',true)+'</div>')
+later(stage>=3?0:1700,()=>{
+ $('ping').innerHTML=btn((clue.line||'').includes('不方便')?'小满　有人来取件也先别开门　[图片]　›':'小满　先别开门　[图片]　›','incoming()').replace('wide red',doneReading('incoming')?'wide outline':'wide newMsg')
+ fx(870,690,.24,.12)
+ d.scrollTop=d.scrollHeight
+})
+}
+function doorEvents(){clue.step='';remember();advance(4);show('414 智能门铃','<div class=pad><b>今天　·　事件记录</b><p class=muteline>18:24 快递送达　／　18:26 小禾在楼下接到电话</p>'+row(9,'18:31　走廊有人经过','时长 4 秒','still(2)')+row(9,'18:26　门锁状态变化','时长 11 秒','archive()')+row(9,'18:24　包裹放置','时长 6 秒','still(0)')+btn(nextScene()[0],'advanceStory()')+btn('对照小满的截图','mediaLog()',true)+'</div>')}
+function still(i){show('门铃快照',camera(9,i?'18:31:04':'18:24:06')+'<div class=pad>'+(i?'小满　“都过了五分钟了，箱子怎么还在？”':'小满　“这张和我妹发来的一样。你再往后翻两分钟呢？”')+btn(nextScene()[0],'advanceStory()')+btn('返回事件记录','doorEvents()',true)+'</div>')}
+
+function camera(n,id){return '<div class=cam>'+img(n)+'<span class=live>REC</span><label>'+id+'</label></div>'}
+function archive(){clue.step="";remember();advance(5);show('414 门铃　·　事件回放',camera(9,'门外　18:26:01')+'<div class=pad id=beats>小满　你看门把手那儿。</div>',true);play()}
+function play(){
+let a=d.querySelector('img'),caption=$('beats')
+fx(77,39,9,.18)
+;[850,1150,1450,3370,3690].forEach((t,i)=>later(t,()=>{
+knock(i<3?-.7:.65)
+a.style.transform='translateY(3px)'
+later(85,()=>a.style.transform='')
+if(i===0)caption.textContent='[敲门声]'
+if(i===2)caption.textContent='[连敲三下，走廊里没有人]'
+if(i===3)caption.textContent='[敲门声又响了]'
+if(i===4)caption.textContent=clue.echo?'小满　又是两下。跟我妹在电话里听到的一样。':'[停了一会儿，又敲了两下]'
+}))
+later(5280,()=>{a.src=images[10];caption.textContent='[门从里面开了]'})
+later(7350,()=>{a.src=images[11];d.querySelector('label').textContent='CAM 02　卧室　实时';fx(2100,140,.8,.32,'noise');caption.textContent='设备已连接　·　小满的旧手机。画面来自卧室。';d.scrollTop=d.scrollHeight})
+later(9500,()=>{clue.watched=true;remember();caption.innerHTML+=btn(nextScene()[0],'advanceStory()')+btn('查看其他时段','doorEvents()',true);d.scrollTop=d.scrollHeight})
+}
+
+
+function ring(){clue.step='';remember();advance(6);show('<span class=urgentDot>来电　·　卧室分机</span>',img(2,'pic')+'<div class=pad><div class=hint>林小满　·　通话保持中</div>「别应声。你听，铃声从哪儿传出来的？」<br>手机屏幕上多了一行小字。<p>上次通话　今天　18:26</p>'+btn('接听','answer()')+btn('挂断，先别开门','reject()',true)+(clue.driver&&clue.echo?btn('合并通话，用派送录音接听','loopCall()',true):btn('查找可用的通话记录','notes()',true))+'</div>',true)
+for(let i=0;i<5;i++)for(let j=0;j<8;j++)later(200+i*2600+j*99,()=>{fx(980,955,.19,.18,'triangle');fx(1340,1310,.17,.09)})}
+function answer(){show('通话中　00:01',camera(11,'CAM 02　卧室')+'<div class=pad id=voice>听筒里传来布料摩擦的声音。</div>',true);fx(900,2100,3,.28,'noise',-.85);later(1700,()=>{$('voice').textContent='「你把手机拿远一点。」';fx(600,1800,2,.3,'noise',.9)});later(3650,()=>{d.querySelector('img').style.filter='brightness(.08)';$('voice').textContent='「挡着我看你了。」'});later(4450,()=>jump(1))}
+function reject(){clue.step='reject';remember();show('卧室　·　实时画面','<div class=pad>铃声还在响，听着像是从衣柜里传出来的。'+camera(11,'CAM 02　卧室')+btn('打开衣柜看看','jump(2)')+btn('不开门，请周师傅取回错寄件','safe()',true)+'</div>',true);later(1100,()=>knock(.8));later(1450,()=>knock(.8))}
+function safe(){
+ clue.step='safe';remember();show('周师傅　·　通话中',camera(9,'414 门外　实时')+'<div class=pad id=voice>「我刚进单元门。你别出来，我上楼拿。」</div>',true)
+ later(1900,()=>{$('voice').textContent='电梯里传来一声提示音。「四楼，到了。」';knock(-1)})
+ later(3900,()=>{d.querySelector('img').src=images[10];$('voice').textContent='「等会儿……你门口怎么还有个穿我们工服的？」';fx(71,36,4,.55)})
+ later(6500,()=>{$('voice').innerHTML='「他转过来了。那张脸……」<p>通话中断</p>'+btn('查看取件进度','complete(3)');d.scrollTop=d.scrollHeight})
+}
+function jump(n){stop();d.innerHTML='<div class=shock></div>';d.querySelector('.shock').style.backgroundImage='url('+images[12]+')';fx(2400,300,.95,.8,'noise');fx(780,88,1.15,.22,'sawtooth');fx(93,28,1.8,.75);later(940,()=>{d.innerHTML='<div style="height:80vh"></div>'});later(2180,()=>complete(n))}
+function complete(n){clue.step='';remember();ending=n;advance(7);finish()}
+function finish(){
+let [title,t]=[[],['本人签收','听筒里的人先开了口。<br>「'+clue.line+'」<p>你咬住舌头。那头传来一声轻轻的吸气声。你尝到了铁锈味。</p>门铃通知弹了出来。<p>18:52　住户已离开。</p>你还坐在床边。窗外有人用你的声音跟楼下卖水果的说，今天不买了。'],['旧机换新','抽屉里的旧手机还亮着。<p>屏幕上正打着一行字。你每眨一次眼，输入框里就多一个字。</p>「你好呀，之前住414的。」<p>你按住删除键。衣柜外面，有人把抽屉推进去了。</p>从门缝往外看，你终于知道卧室那台手机拍出来的画面为什么总是歪的了。你得把脸贴在木板上，才看得见门口。'],['退件成功','手机刚弹出「包裹已取回」，周师傅就发来一条消息。<p>「我还在楼下等电梯。刚才谁用我的号给你打电话了？」</p>你点开门铃。箱子还在门口。电梯停在四楼，门开着，里面一个人也没有。<p>周师傅正在输入……</p>「厨房窗户底下那个阀记得拧紧，晚上老滴水。」'],
+['无人接听','卧室里的手机断了线。小满没挂。你们隔着电话听了半天，最后她小声说了句，面都发酸了。<p>第二天，周师傅来取箱子。你们当面拆开，里面只有一根盘得整整齐齐的电话线。</p>搬走那天，你往厨房窗台上放了条干毛巾。<p>楼下有人喊你慢点。</p>你没回头。']][ending]
+show('通话结束','<div class=end>结局　0'+ending+' / 04<h2>'+title+'</h2>'+t+'<p>· · ·</p>'+btn('回到来电','retry()')+btn('重新开始','reset()',true)+'</div>',true)}
+function retry(){stage=6;ending=0;clue.step='';ring()}
+window.addEventListener('load',()=>{for(const src of images){const pic=new Image();pic.fetchPriority='low';pic.src=src}},{once:true})</script></html>
+
+
+
+
